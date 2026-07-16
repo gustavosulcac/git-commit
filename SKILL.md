@@ -88,9 +88,10 @@ Realiza commits no Git com mensagens semânticas no padrão Conventional Commits
 - **Sempre usar `ask_user_question` para consultar o usuário antes de realizar o commit**
 - Usar `ask_user_question` com opções claras para confirmar o commit
 - Aguardar a resposta do `ask_user_question` antes de executar `git commit`
-- **Mensagem de commit em minúsculas, em português** (exceto primeiro commit pode ser "chore: initial commit")
+- **Toda a descrição do commit em minúsculas, em português** — a descrição após o `tipo(escopo):` deve ser escrita inteiramente em minúsculas (exceto nomes próprios, siglas ou referências a identificadores que preservem caixa original). Exemplo: ✅ `feat(auth): adiciona validação de token jwt` | ❌ ~~`feat(auth): Adiciona validação de token JWT`~~
 - **Nomes dos arquivos manter o formato original**
 - **Sempre execute `git status` primeiro** para identificar os arquivo modificados
 - **Analise os arquivos modificados** para determinar o tipo de commit adequado
 - **Use `git add .` para adicionar todos os arquivos modificados** (exceto arquivos de build, cache ou secrets como `.env`, `node_modules/`, `dist/`, etc.)
 - **Se houver múltiplas mudanças não relacionadas**, agrupe em um único commit com a descrição mais relevante
+- **Mensagens de commit NÃO devem conter emojis** — usar apenas texto simples no formato Conventional Commits. Exemplo: ✅ `chore(get-pi-package): revisa pi-lean-ctx como instalado` | ❌ ~~`chore(get-pi-package): revisa pi-lean-ctx como ⚡ Instalado`~~
